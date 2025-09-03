@@ -1,0 +1,11 @@
+🌐 Starting web server on port 8000
+📁 Serving files from: /home/user/webapp
+✅ Server running at http://0.0.0.0:8000
+🚀 Server is ready to accept connections
+03/Sep/2025 02:31:06 - "HEAD / HTTP/1.1" 200 -
+03/Sep/2025 02:31:16 - "GET / HTTP/1.1" 200 -
+03/Sep/2025 02:31:53 - "GET / HTTP/1.1" 200 -
+03/Sep/2025 02:31:53 - "GET /style.css HTTP/1.1" 200 -
+03/Sep/2025 02:31:54 - "GET /script.js HTTP/1.1" 200 -
+03/Sep/2025 02:32:02 - code 404, message File not found
+03/Sep/2025 02:32:02 - "GET /favicon.ico HTTP/1.1" 404 -
