@@ -1,0 +1,267 @@
+{
+  "models": {
+    "chat": {
+      "default": "gpt-4",
+      "options": {
+        "gpt-4": {
+          "type": "openai",
+          "model": "gpt-4",
+          "max_tokens": 2048,
+          "temperature": 0.7,
+          "description": "Most capable model for complex reasoning"
+        },
+        "gpt-3.5-turbo": {
+          "type": "openai",
+          "model": "gpt-3.5-turbo",
+          "max_tokens": 2048,
+          "temperature": 0.7,
+          "description": "Fast and efficient for most tasks"
+        },
+        "claude-2": {
+          "type": "anthropic",
+          "model": "claude-2",
+          "max_tokens": 2048,
+          "temperature": 0.7,
+          "description": "Excellent for analysis and creative tasks"
+        },
+        "claude-instant": {
+          "type": "anthropic",
+          "model": "claude-instant-1",
+          "max_tokens": 2048,
+          "temperature": 0.7,
+          "description": "Fast Claude model for quick responses"
+        }
+      }
+    },
+    "code": {
+      "default": "gpt-4",
+      "options": {
+        "gpt-4": {
+          "type": "openai",
+          "model": "gpt-4",
+          "max_tokens": 1024,
+          "temperature": 0.2,
+          "description": "Best for complex code generation and analysis"
+        },
+        "gpt-3.5-turbo": {
+          "type": "openai",
+          "model": "gpt-3.5-turbo",
+          "max_tokens": 1024,
+          "temperature": 0.2,
+          "description": "Good for standard coding tasks"
+        },
+        "codex": {
+          "type": "openai",
+          "model": "code-davinci-002",
+          "max_tokens": 1024,
+          "temperature": 0.1,
+          "description": "Specialized for code completion and generation"
+        }
+      }
+    }
+  },
+  "features": {
+    "real_time_chat": true,
+    "code_generation": true,
+    "code_review": true,
+    "debugging_assistance": true,
+    "code_completion": true,
+    "syntax_highlighting": true,
+    "multi_language_support": true,
+    "conversation_memory": true,
+    "streaming_responses": true,
+    "file_upload": true,
+    "code_execution": false,
+    "version_control_integration": true
+  },
+  "supported_languages": [
+    {
+      "name": "Python",
+      "extensions": [".py"],
+      "syntax": "python",
+      "features": ["analysis", "generation", "debugging", "optimization"]
+    },
+    {
+      "name": "JavaScript",
+      "extensions": [".js", ".jsx"],
+      "syntax": "javascript",
+      "features": ["analysis", "generation", "debugging", "optimization"]
+    },
+    {
+      "name": "TypeScript",
+      "extensions": [".ts", ".tsx"],
+      "syntax": "typescript",
+      "features": ["analysis", "generation", "debugging", "optimization"]
+    },
+    {
+      "name": "Java",
+      "extensions": [".java"],
+      "syntax": "java",
+      "features": ["analysis", "generation", "debugging", "optimization"]
+    },
+    {
+      "name": "C++",
+      "extensions": [".cpp", ".cc", ".cxx"],
+      "syntax": "cpp",
+      "features": ["analysis", "generation", "debugging", "optimization"]
+    },
+    {
+      "name": "C",
+      "extensions": [".c"],
+      "syntax": "c",
+      "features": ["analysis", "generation", "debugging", "optimization"]
+    },
+    {
+      "name": "C#",
+      "extensions": [".cs"],
+      "syntax": "csharp",
+      "features": ["analysis", "generation", "debugging", "optimization"]
+    },
+    {
+      "name": "Go",
+      "extensions": [".go"],
+      "syntax": "go",
+      "features": ["analysis", "generation", "debugging", "optimization"]
+    },
+    {
+      "name": "Rust",
+      "extensions": [".rs"],
+      "syntax": "rust",
+      "features": ["analysis", "generation", "debugging", "optimization"]
+    },
+    {
+      "name": "PHP",
+      "extensions": [".php"],
+      "syntax": "php",
+      "features": ["analysis", "generation", "debugging", "optimization"]
+    },
+    {
+      "name": "Ruby",
+      "extensions": [".rb"],
+      "syntax": "ruby",
+      "features": ["analysis", "generation", "debugging", "optimization"]
+    },
+    {
+      "name": "Swift",
+      "extensions": [".swift"],
+      "syntax": "swift",
+      "features": ["analysis", "generation", "debugging", "optimization"]
+    },
+    {
+      "name": "Kotlin",
+      "extensions": [".kt"],
+      "syntax": "kotlin",
+      "features": ["analysis", "generation", "debugging", "optimization"]
+    },
+    {
+      "name": "HTML",
+      "extensions": [".html", ".htm"],
+      "syntax": "html",
+      "features": ["analysis", "generation", "optimization"]
+    },
+    {
+      "name": "CSS",
+      "extensions": [".css"],
+      "syntax": "css",
+      "features": ["analysis", "generation", "optimization"]
+    },
+    {
+      "name": "SQL",
+      "extensions": [".sql"],
+      "syntax": "sql",
+      "features": ["analysis", "generation", "optimization"]
+    },
+    {
+      "name": "Shell Script",
+      "extensions": [".sh", ".bash"],
+      "syntax": "bash",
+      "features": ["analysis", "generation", "debugging"]
+    },
+    {
+      "name": "YAML",
+      "extensions": [".yml", ".yaml"],
+      "syntax": "yaml",
+      "features": ["analysis", "generation"]
+    },
+    {
+      "name": "JSON",
+      "extensions": [".json"],
+      "syntax": "json",
+      "features": ["analysis", "generation"]
+    },
+    {
+      "name": "XML",
+      "extensions": [".xml"],
+      "syntax": "xml",
+      "features": ["analysis", "generation"]
+    }
+  ],
+  "rate_limits": {
+    "requests_per_minute": 60,
+    "requests_per_hour": 1000,
+    "max_message_length": 10000,
+    "max_code_length": 50000,
+    "concurrent_connections": 10
+  },
+  "security": {
+    "input_validation": true,
+    "output_sanitization": true,
+    "code_execution_sandbox": false,
+    "file_upload_restrictions": {
+      "max_size_mb": 10,
+      "allowed_extensions": [".txt", ".py", ".js", ".html", ".css", ".json", ".md"],
+      "scan_for_malware": true
+    }
+  },
+  "ui_preferences": {
+    "theme": "dark",
+    "syntax_highlighting": "prism",
+    "font_family": "Monaco, 'Courier New', monospace",
+    "font_size": 14,
+    "line_numbers": true,
+    "word_wrap": true,
+    "auto_complete": true,
+    "vim_mode": false,
+    "emacs_mode": false
+  },
+  "integrations": {
+    "github": {
+      "enabled": false,
+      "features": ["repository_analysis", "pull_request_review"]
+    },
+    "gitlab": {
+      "enabled": false,
+      "features": ["repository_analysis", "merge_request_review"]
+    },
+    "bitbucket": {
+      "enabled": false,
+      "features": ["repository_analysis"]
+    },
+    "jira": {
+      "enabled": false,
+      "features": ["issue_tracking"]
+    },
+    "slack": {
+      "enabled": false,
+      "features": ["notifications", "bot_integration"]
+    },
+    "discord": {
+      "enabled": false,
+      "features": ["notifications", "bot_integration"]
+    }
+  },
+  "monitoring": {
+    "collect_usage_stats": true,
+    "performance_monitoring": true,
+    "error_reporting": true,
+    "user_feedback": true
+  },
+  "experimental": {
+    "voice_input": false,
+    "voice_output": false,
+    "image_analysis": false,
+    "diagram_generation": false,
+    "collaborative_editing": false,
+    "ai_pair_programming": true
+  }
+}
